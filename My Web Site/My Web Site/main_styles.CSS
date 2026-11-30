@@ -1,0 +1,42 @@
+html {font-family: "verdana", "geneva", sans-serif; font-size: 18px; line-height: 1.6;}
+body {   margin: 0 auto ;
+        max-width: 44rem;
+  padding: 2rem;
+      background-color: #fdfdf6;
+color: #26333d
+}
+h1 {
+        border-bottom: 3px solid #1b6ca8;
+   color: #1b6ca8;
+      margin-bottom: 0.25rem
+}
+
+
+
+h2 { border-bottom : 1px dashed #999; color: #1b6ca8; font-size: 1.4rem; margin-top: 2rem }
+.name {
+  color: #6b7a83;
+      font-style: italic;
+   margin-top: 0
+}
+.check {
+        background-color: #e4f5e4;
+  border: 2px solid #2e7d32;
+      border-radius: 6px;
+   color: #1b5e20;
+        font-weight: bold;
+  padding: 0.75rem 1rem
+}
+
+
+.check::before { content: "\2713  " }
+
+
+
+img { max-width: 100% }
+figure { border: 1px solid #ccc; margin: 1rem 0; padding: 0.5rem }
+figcaption {   color: #6b7a83;
+      font-size: 0.85rem
+}
+ul { line-height: 1.9 }
+a { color: #1b6ca8 }
