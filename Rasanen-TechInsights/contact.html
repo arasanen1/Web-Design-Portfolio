@@ -1,0 +1,174 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Insights - Contact Us</title>
+
+<style>
+    body {
+        background-color: #f5f3fa;
+        color: #25213f;
+        font-family: Arial, sans-serif;
+        margin: 0;
+    }
+
+    header {
+        background-color: #25213f;
+        color: white;
+        text-align: center;
+        padding: 30px;
+    }
+
+    nav {
+        background-color: #6d4c9c;
+        padding: 15px;
+        text-align: center;
+    }
+
+    nav a {
+        color: white;
+        margin: 15px;
+        text-decoration: none;
+    }
+
+    main {
+        max-width: 900px;
+        margin: 30px auto;
+        padding: 20px;
+    }
+
+form {
+    background-color: white;
+    padding: 25px;
+    border-left: 5px solid #a78bfa;
+    border-radius: 8px;
+    box-shadow: 0 3px 8px #cccccc;
+}
+
+form label {
+    color: #25213f;
+}
+
+form input[type="text"],
+form input[type="email"],
+form input[type="tel"],
+form select,
+form textarea {
+    display: block;
+    width: 95%;
+    padding: 10px;
+    margin: 8px 0 18px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+}
+
+form button {
+    background-color: #6d4c9c;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+form button:hover {
+    background-color: #4b3272;
+}
+
+footer {
+    background-color: #25213f;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+</style>
+
+</head>
+<body>
+
+    <header>
+        <h1>Contact Tech Insights</h1>
+        <p>We'd Love to Hear From You!</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="comparison.html">Product Comparison</a>
+        <a href="contact.html">Contact Us</a>
+    </nav>
+
+    <main>
+        <h2>Get in Touch</h2>
+        <p>Have a question about technology, a product
+        recommendation, or an idea for a future article?
+        Send us a message! We welcome your questions,
+        suggestions, and feedback.</p>
+
+<h2>Send Us a Message</h2>
+
+<form>
+    <label for="fullname">Full Name:</label>
+    <input type="text" id="fullname" name="fullname" required>
+
+<label for="email">Email Address:</label>
+<input type="email" id="email" name="email" required>
+
+<label for="phone">Phone Number:</label>
+<input type="tel" id="phone" name="phone">
+
+<label for="subject">Subject:</label>
+<select id="subject" name="subject" required>
+    <option value="">Choose a subject</option>
+    <option value="question">Technology Question</option>
+    <option value="review">Product Review Request</option>
+    <option value="suggestion">Article Suggestion</option>
+    <option value="feedback">Website Feedback</option>
+</select>
+
+<label for="message">Your Message:</label>
+<textarea id="message" name="message" rows="5" cols="40" required></textarea>
+
+<p>What technology topics interest you?</p>
+
+<input type="checkbox" id="smartphones" name="interests" value="smartphones">
+<label for="smartphones">Smartphones</label>
+
+<input type="checkbox" id="ai" name="interests" value="ai">
+<label for="ai">Artificial Intelligence</label>
+
+<input type="checkbox" id="smarthomes" name="interests" value="smarthomes">
+<label for="smarthomes">Smart Home Technology</label>
+
+<fieldset>
+    <legend>Communication Preferences</legend>
+
+    <p>
+        <input type="checkbox" id="newsletter" name="newsletter">
+        <label for="newsletter">Subscribe to our newsletter</label>
+    </p>
+
+    <p>
+        <input type="checkbox" id="terms" name="terms" required>
+        <label for="terms">I agree to the Terms and Conditions</label>
+    </p>
+</fieldset>
+
+<p>
+    <button type="submit">Send Message</button>
+</p>
+
+</form>
+
+    </main>
+
+<footer>
+    <p>&copy; 2024 Tech Insights. All Rights Reserved.</p>
+    <p>Exploring Technology, One Innovation at a Time.</p>
+</footer>
+
+</body>
+</html>
