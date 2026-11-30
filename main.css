@@ -1,60 +1,102 @@
 
-/*
-Name: Julie Rasanen
-Assignment: CSS Text and Font Styling
-*/
-
-
+* {
+    box-sizing: border-box;
+}
 
 body {
-    font-family: 'Open Sans', Arial, sans-serif;
-    font-size: 1.1em;
-    line-height: 1.8;
+    font-family: Arial, sans-serif;
+    background-color: #f0f4f8;
     color: #333333;
+    margin: 0;
+    line-height: 1.6;
 }
 
-
-
-h1 {
-    font-family: 'Montserrat', Arial, sans-serif;
-    font-size: 3em;
+header {
+    background-color: #17365d;
+    color: white;
     text-align: center;
-    text-transform: uppercase;
-    letter-spacing: 4px;
-    color: #2c3e50;
+    padding: 35px 20px;
 }
 
+header h1 {
+    margin: 0;
+    font-size: 36px;
+}
 
+header p {
+    font-size: 20px;
+    margin: 10px 0;
+}
+
+main {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px #cccccc;
+    overflow-x: auto;
+}
 
 h2 {
-    font-family: 'Montserrat', Arial, sans-serif;
-    font-size: 2em;
-    font-weight: 700;
-    color: #3498db;
+    color: #17365d;
+    border-bottom: 2px solid #17365d;
+    padding-bottom: 10px;
 }
 
-
-
-p {
-    text-align: justify;
-    margin-bottom: 20px;
+table {
+    width: 100%;
+    border-collapse: collapse;
 }
 
-
-
-ul {
-    line-height: 1.6;
-    margin-left: 40px;
+th {
+    background-color: #17365d;
+    color: white;
 }
 
-li {
-    margin-bottom: 10px;
+th, td {
+    border: 1px solid #cccccc;
+    padding: 12px;
+    text-align: left;
 }
 
-
+tr:nth-child(even) {
+    background-color: #eef3f8;
+}
 
 a {
-    color: #3498db;
+    color: #17365d;
+    font-weight: bold;
     text-decoration: none;
-    font-weight: 600;
+}
+
+a:hover {
+    color: #0077cc;
+    text-decoration: underline;
+}
+
+footer {
+    background-color: #17365d;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+@media (max-width: 600px) {
+    main {
+        padding: 10px;
+    }
+
+    section {
+        padding: 15px;
+    }
+
+    header h1 {
+        font-size: 28px;
+    }
 }
